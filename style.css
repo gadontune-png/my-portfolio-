@@ -1,0 +1,325 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+
+
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 12%;
+    background:black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-style: solid;
+    border-color: rgb(248, 218, 48);
+    border-top: solid;
+    border-left: solid;
+    border-right: solid;
+    z-index: 100;
+   
+   
+   
+    
+    
+}
+
+.logo{
+    font-size: 26px;
+    color: goldenrod;
+    font-weight: 1000;
+    transition: 1.10s ease;
+      box-shadow: 0 0 25px goldenrod,
+                0 0 50px goldenrod;
+    border-radius: 90%;
+    
+    
+}
+
+.logo:hover{
+    color: goldenrod;
+    text-shadow: 0 0 25px goldenrod,
+                 0 0 60pcx goldenrod;
+    transform: scale(2.1); 
+              
+                
+                    
+}
+
+.navbar a{
+    font-size: 17px;
+    color: goldenrod;
+    font-weight: 500;
+    margin: 0 20px;
+    border-bottom:4px goldenrod;
+    transition: 0.2s ease;
+    
+
+}
+
+.navbar a:hover,
+.navbar a.levi{
+          color: goldenrod;
+          border-bottom: 3px solid goldenrod;
+         
+           
+    
+}
+
+.gad{
+      padding: 10px 27px;
+      background-color: goldenrod;
+      color: black;
+      border: 2px solid transparent;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      transition: 0.2s;
+
+}
+
+.gad:hover{
+    background-color: goldenrod;
+    box-shadow: 2px 0px 60px goldenrod;
+    color: black;
+    transform: scale(1.1) 
+}
+
+.hhh{
+    background-color: black;
+}
+
+
+.slash{
+    
+    width: 100%;
+    background: black;
+    display: flex;
+    align-items: center;
+    gap: 7em;
+    padding: 32px 12% 0;
+    margin-top: 90px;
+     padding-bottom: 60px;
+      margin-bottom: 40px;
+
+}
+
+.fresh{
+    max-width: 800px;
+    
+
+}
+.fresh h2{
+    font-size: 42px;
+    color: goldenrod;
+    
+
+}
+
+.slash h3{
+    font-size: 62px;
+    line-height: 1.2;
+    color: goldenrod;
+
+}
+.slash p{
+    font-size: 18px;
+    margin: 25px 0 30px;
+    color: antiquewhite;
+
+}
+.s1{
+    width: 120px;
+    margin-top: 40px;
+
+
+
+}
+.s1{
+    padding: 1px 15px;
+    background-color: goldenrod;
+    color: black;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    font-size: 19px;
+    letter-spacing: 1px;
+    font-weight: 600;
+    transition: 0.2s;
+     text-shadow: 0 0 25px white,
+                 0 0 60pcx white;
+}
+.s1:hover{
+    background-color: white;
+    color: black;
+    border: 3px solid goldenrod ;
+    border-radius: 15px;
+ 
+}
+
+.img-box img{
+    border-radius: 50%;
+    width: 350px;
+    box-shadow: 0 0 25px goldenrod,
+                0 0 50px goldenrod;
+}
+      
+.about{
+    display: flex;
+    justify-content: center;
+    align-items: top;
+    padding: 12% 8%;
+    gap: 10em;
+    background: black;
+    
+}
+
+.img22 img{
+    position: relative;
+    width: 300px;
+    box-shadow: 0 0 25px goldenrod,
+                0 0 50px goldenrod;
+    border-radius: 30%;
+}
+
+.about-content h2{
+    text-align: left;
+    color: antiquewhite;
+    font-size: 25px;
+    color: black;
+    margin-bottom: 26px;
+    box-shadow: 0 0 25px goldenrod,
+                0 0 50px goldenrod;
+    width: 150px;
+    border-radius: 40px;
+    background-color: goldenrod;
+    font-weight: 800;
+    padding: 10px;
+
+        
+}
+
+.about-content p{
+    color: antiquewhite;
+    font-size: 20px;
+}
+
+.project{
+    background-color: black;
+    color: goldenrod;
+    display: flex;
+    justify-content: center;
+    align-items: top;
+    margin:20px;
+    margin-bottom: 300px;
+    
+}
+
+.del{
+    display:grid;
+    grid-template-columns: repeat(200px 1f);
+    gap: 90px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 70px;
+   
+    
+}
+
+.class{
+    background: rgb(12, 12, 61);
+    height: 350px;
+    width: 650px;
+    text-align: center;
+    color: white;
+    font-weight: 600;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 70px 50px; 
+    box-shadow :0 0 25px goldenrod,
+                0 0 0px goldenrod;
+    border-radius: 20px;
+    transition: 0.46s;
+    
+}
+
+.class:hover{
+    background-color: goldenrod;
+    box-shadow: 2px 0px 60px goldenrod;
+    color: black;
+    transform: scale(1.1)
+    
+     
+
+
+}
+
+.heavyg{
+    background-color: black;
+    text-align: center;
+    color: goldenrod;
+    font-size: 25px;
+    font-weight: 800px;
+    box-shadow :0 0 25px goldenrod,
+                0 0 0px goldenrod;
+    
+   
+}
+
+.pro{
+    display: flex;
+    justify-content: center;
+}
+
+.pro h2{
+      text-align: left;
+    color: antiquewhite;
+    font-size: 25px;
+    color: black;
+    margin-bottom: 26px;
+    box-shadow: 0 0 25px goldenrod,
+                0 0 50px goldenrod;
+    width: 150px;
+    border-radius: 40px;
+    background-color: goldenrod;
+    font-weight: 800;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+
+}
+
+.footer{
+    color: black;
+    padding:15px;
+    background-color: goldenrod;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.two img{
+    width: 650px;
+    height: 300px;
+    justify-items: start;
+    padding: 0%;
+
+
+}
+
+.five img {
+     width: 650px;
+    height: 300px;
+    justify-items: start;
+    padding: 0%;
+
+}
